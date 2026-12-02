@@ -1,0 +1,25 @@
+{
+  "name": "829 P&L",
+  "short_name": "829 P&L",
+  "description": "Дашборд 829 P&L — выручка, доставка, себестоимость",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#16181d",
+  "theme_color": "#16181d",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "icon_829.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon_829.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
